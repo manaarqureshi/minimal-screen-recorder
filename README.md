@@ -2,7 +2,7 @@
 
 A sleek, hardware-accelerated, ultra-compact floating screen recorder widget for Windows. Built with Python and Tkinter, it utilizes **NVIDIA NVENC** (via FFmpeg) to record high-framerate video directly from the GPU with **zero CPU/GPU overhead**, making it perfect for recording high-end gaming, streaming, or smooth tutorials.
 
-![Sleek UI Demo](https://raw.githubusercontent.com/username/repository/main/demo.png) *(Note: Replace with your repository screenshot link once uploaded!)*
+![Sleek UI Demo](demo.png)
 
 ---
 
